@@ -10,7 +10,7 @@ When you have edited a page, you can customize the commit message and then click
 
 ## YAML frontmatter
 
-Repositorium supports YAML frontmatter, a concept borrowed from [Jekyll](http://jekyllrb.com/). This frontmatter will not be displayed, but will be parsed by Repositorium and used for different purposes. In Markdown files (files with the filename extension `.md`), simply put a block of YAML-formatted key-value pairs between two lines containing three or more dashes, like this:
+Repositorium supports YAML frontmatter, a concept borrowed from [Jekyll](http://jekyllrb.com/). This frontmatter will not be displayed, but will be parsed by Repositorium and used for different purposes. In Markdown files (files with the filename extension `.md`), simply put a block of YAML-formatted key-value pairs between two lines containing three or more dashes at the beginning of the file, like this:
 
 ```yaml
 ---
