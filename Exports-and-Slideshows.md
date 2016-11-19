@@ -18,7 +18,7 @@ You can download any file's source by clicking on the "Download" link in the "Ex
 
 ## Slideshow
 
-Repositorium comes with [Remark](https://remarkjs.com/), a JavaScript slideshow tool that automatically converts Markdown files into beautiful slideshows in your browser. With this feature, you can present any page in your wiki as an instant slideshow (pretty cool, huh?). Simply click on the "Slideshow" link in the "Export" menu on the top right of the page.
+Repositorium comes with [Remark](https://remarkjs.com/), a JavaScript slideshow tool that automatically converts Markdown files into beautiful slideshows in your browser. With this feature, you can present any page in your wiki as an instant slideshow (pretty cool, huh?). Simply click on the "Slideshow" link in the "Export" menu on the top right of the page, or append `?remark` to the page URL in your browser.
 
 Individual slides are separated by horizontal rulers that you can put in your page source like this:
 
